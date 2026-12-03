@@ -108,12 +108,21 @@ vercel --prod
 - **Excel Export**: SheetJS (xlsx library)
 - **Deployment**: Vercel
 
+## Task 2: People/Phone OSINT Tools Report
+
+A comprehensive research report documenting **20 OSINT tools** for People and Phone number intelligence. The report covers tool descriptions, features, pricing, and a complete integration workflow showing how the tools work together.
+
+**Report:** [task2-people-phone-osint-tools.html](task2-people-phone-osint-tools.html)
+
+Tools covered: PhoneInfoga, Truecaller, Sherlock, SpiderFoot, OSINT Framework, Maltego, Holehe, Numverify, Pipl, Ignorant, OpenCNAM, Recon-ng, Sync.me, HLR Lookup, theHarvester, OSINT Industries, Google Dorking, Dehashed, Social Searcher, EYECON.
+
 ## Course Info
 
-**OSINT Course - Task 1**  
+**OSINT Course (Tasks 1 & 2)**  
 Instructor: Hilmand Khan  
 Student: Khubab Ahmed
 
 ---
 
-*All tools use free API tiers. No paid subscriptions required.*
+*Task 1: All 13 tools use free API tiers. No paid subscriptions required.*  
+*Task 2: Report documenting 20 People/Phone OSINT tools with integration workflow.*
